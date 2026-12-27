@@ -1,0 +1,1 @@
+<iframe src="https://itosoken.github.io/public-shakai/shakai_jinbutsu.html" title="社会福祉士 歌で覚える人物シリーズ（問題演習）" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen style="display:block;width:100%;height:90vh;min-height:640px;max-height:1000px;border:1px solid #cbdfee;border-radius:12px;background:#fff;" loading="lazy"></iframe>
